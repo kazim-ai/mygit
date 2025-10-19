@@ -1,3 +1,4 @@
 # mygit
-this is my first Git Repository.
-author - mohammed kazim
+This is my first Git Repository.
+<br> 
+Author - Mohammed kazim
